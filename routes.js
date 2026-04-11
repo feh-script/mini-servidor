@@ -7,7 +7,7 @@ function routes(req, res) {
 
     if (route === '/') {
         res.writeHead(200, { 'Content-Type': 'application/json' });
-        res.end('Servidor funcionando');
+        res.end('Servidor funcionandooo');
     }
     else if ( route === '/filmes' ) {
         if (filmes) {
@@ -28,3 +28,5 @@ function routes(req, res) {
         res.end(JSON.stringify({ message: 'Filme não encontrados' }));
     }
 }
+
+module.exports = routes;
